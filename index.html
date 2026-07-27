@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Suphian — Graphics Designer & IT Professional</title>
+<title>Xuphian — Graphics Designer & IT Professional</title>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
@@ -16,7 +16,7 @@
 <!-- MOBILE MENU -->
 <div class="mobile-menu" id="mobileMenu">
   <button class="mobile-menu-close" onclick="closeMenu()"><span class="material-icons">close</span></button>
-  <div class="mob-logo">Suphian<span>.</span></div>
+  <div class="mob-logo">Xuphian<span>.</span></div>
   <ul>
     <li><a href="#about" onclick="closeMenu()"><span class="material-icons">person</span>About Me</a></li>
     <li><a href="#services" onclick="closeMenu()"><span class="material-icons">design_services</span>Services</a></li>
@@ -33,7 +33,7 @@
 
 <!-- NAV -->
 <nav>
-  <a href="#" class="logo">Suphian<span>.</span></a>
+  <a href="#" class="logo">Xuphian<span>.</span></a>
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
     <li><a href="#services">Services</a></li>
@@ -56,7 +56,7 @@
   <div class="hero-particles" id="particles"></div>
   <div class="hero-inner">
     <div class="hero-content">
-      <h1 class="hero-title">Hi, I'm <br><span class="pink">Suphian</span></h1>
+      <h1 class="hero-title">Hi, I'm <br><span class="pink">Xuphian</span></h1>
       <p class="hero-subtitle">Graphics Designer &amp; IT Professional</p>
       <p class="hero-desc">I craft compelling visual identities and build robust digital solutions — blending creative design with technical expertise to bring ideas to life across Uganda and beyond.</p>
       <div class="hero-btns">
@@ -76,7 +76,7 @@
         <div class="orbit-ring2"></div>
         <div class="hero-avatar-ring">
           <div class="hero-avatar-inner">
-            <img src=" photos/kifule.jpeg" alt="Suphian — Professional Photo" />
+            <img src=" photos/kifule.jpeg" alt="Xuphian — Professional Photo" />
           </div>
         </div>
         <div class="floating-badge fb1"><span class="fb-dot"></span>Available for Work</div>
@@ -93,7 +93,7 @@
   <div class="about-grid">
     <div class="about-img-wrap">
       <div class="about-img-box">
-        <img src="photos/kifule.jpeg " alt="Suphian" />
+        <img src="photos/kifule.jpeg " alt="Xuphian" />
         <div class="about-img-overlay"></div>
       </div>
       <div class="exp-badge"><span class="num">6+</span><span class="lbl">Years Experience</span></div>
@@ -101,7 +101,7 @@
     <div>
       <p class="section-tag">About Me</p>
       <h2 class="section-title">6 Years of Designing <span class="pink">Beautiful.</span></h2>
-      <p class="section-desc" style="margin-bottom:2rem;">I'm Suphian, a passionate graphics designer and IT professional based in Kampala, Uganda. I specialise in brand identity, UI/UX, and digital solutions that make a lasting impression on audiences across Africa and beyond.</p>
+      <p class="section-desc" style="margin-bottom:2rem;">I'm Xuphian, a passionate graphics designer and IT professional based in Kampala, Uganda. I specialise in brand identity, UI/UX, and digital solutions that make a lasting impression on audiences across Africa and beyond.</p>
       <div class="about-tabs">
         <button class="tab-btn active" onclick="showTab('skills',event)">Main Skills</button>
         <button class="tab-btn" onclick="showTab('awards',event)">Awards</button>
@@ -277,42 +277,138 @@
     </div>
     <div class="portfolio-filter">
       <button class="filter-btn active" onclick="filterPortfolio('all',this)"><span class="material-icons" style="font-size:14px;">grid_view</span>All</button>
-      <button class="filter-btn" onclick="filterPortfolio('branding',this)">Branding</button>
-      <button class="filter-btn" onclick="filterPortfolio('ui',this)">UI/UX</button>
-      <button class="filter-btn" onclick="filterPortfolio('print',this)">Print</button>
+      <button class="filter-btn" onclick="filterPortfolio('graphics',this)">Graphics</button>
+      <button class="filter-btn" onclick="filterPortfolio('printing',this)">Printing</button>
       <button class="filter-btn" onclick="filterPortfolio('web',this)">Web</button>
+      <button class="filter-btn" onclick="filterPortfolio('shots',this)">Shots</button>
+      <button class="filter-btn" onclick="filterPortfolio('ui',this)">UI/UX</button>
     </div>
   </div>
   <div class="portfolio-grid" style="margin-top:1.5rem;">
-    <div class="portfolio-item" data-cat="branding">
-      <img src="https://images.unsplash.com/photo-1634942537034-2531766767d1?w=400&h=300&fit=crop" alt="TechHub Uganda Brand Identity" loading="lazy" />
-      <div class="portfolio-badge">Branding</div>
-      <div class="portfolio-overlay"><h4>TechHub Uganda</h4><p>Brand Identity</p></div>
+    <div class="portfolio-item" data-cat="graphics">
+      <img src="photos/GRAPHICS1.jfif" alt="Graphics sample 1" loading="lazy" />
+      <div class="portfolio-badge">Graphics</div>
+      <div class="portfolio-overlay"><h4>Graphics Sample</h4><p>Creative concept</p></div>
     </div>
-    <div class="portfolio-item" data-cat="ui">
-      <img src="https://images.unsplash.com/photo-1616469829581-73993eb86b02?w=400&h=300&fit=crop" alt="FinApp Mobile UI" loading="lazy" />
-      <div class="portfolio-badge">UI/UX</div>
-      <div class="portfolio-overlay"><h4>FinApp Mobile</h4><p>UI/UX Design</p></div>
+    <div class="portfolio-item" data-cat="graphics">
+      <img src="photos/GRAPHICS2.jfif" alt="Graphics sample 2" loading="lazy" />
+      <div class="portfolio-badge">Graphics</div>
+      <div class="portfolio-overlay"><h4>Graphics Sample</h4><p>Creative concept</p></div>
+    </div>
+    <div class="portfolio-item" data-cat="graphics">
+      <img src="photos/GRAPHICS3.png" alt="Graphics sample 3" loading="lazy" />
+      <div class="portfolio-badge">Graphics</div>
+      <div class="portfolio-overlay"><h4>Graphics Sample</h4><p>Creative concept</p></div>
+    </div>
+    <div class="portfolio-item" data-cat="graphics">
+      <img src="photos/GRAPHICS4.jfif" alt="Graphics sample 4" loading="lazy" />
+      <div class="portfolio-badge">Graphics</div>
+      <div class="portfolio-overlay"><h4>Graphics Sample</h4><p>Creative concept</p></div>
+    </div>
+    <div class="portfolio-item" data-cat="graphics">
+      <img src="photos/GRAPHICS44.png" alt="Graphics sample 5" loading="lazy" />
+      <div class="portfolio-badge">Graphics</div>
+      <div class="portfolio-overlay"><h4>Graphics Sample</h4><p>Creative concept</p></div>
+    </div>
+    <div class="portfolio-item" data-cat="graphics">
+      <img src="photos/GRAPHICS444.jfif" alt="Graphics sample 6" loading="lazy" />
+      <div class="portfolio-badge">Graphics</div>
+      <div class="portfolio-overlay"><h4>Graphics Sample</h4><p>Creative concept</p></div>
+    </div>
+    <div class="portfolio-item" data-cat="graphics">
+      <img src="photos/GRAPHICS5.png" alt="Graphics sample 7" loading="lazy" />
+      <div class="portfolio-badge">Graphics</div>
+      <div class="portfolio-overlay"><h4>Graphics Sample</h4><p>Creative concept</p></div>
+    </div>
+    <div class="portfolio-item" data-cat="graphics">
+      <img src="photos/GRAPHICS6.jpeg" alt="Graphics sample 8" loading="lazy" />
+      <div class="portfolio-badge">Graphics</div>
+      <div class="portfolio-overlay"><h4>Graphics Sample</h4><p>Creative concept</p></div>
+    </div>
+    <div class="portfolio-item" data-cat="graphics">
+      <img src="photos/GRAPHICS3273.png" alt="Graphics sample 9" loading="lazy" />
+      <div class="portfolio-badge">Graphics</div>
+      <div class="portfolio-overlay"><h4>Graphics Sample</h4><p>Creative concept</p></div>
+    </div>
+    <div class="portfolio-item" data-cat="printing">
+      <img src="photos/PRINTING1.jfif" alt="Printing sample 1" loading="lazy" />
+      <div class="portfolio-badge">Printing</div>
+      <div class="portfolio-overlay"><h4>Printing Sample</h4><p>Print media</p></div>
+    </div>
+    <div class="portfolio-item" data-cat="printing">
+      <img src="photos/PRINTING%202.jfif" alt="Printing sample 2" loading="lazy" />
+      <div class="portfolio-badge">Printing</div>
+      <div class="portfolio-overlay"><h4>Printing Sample</h4><p>Print media</p></div>
+    </div>
+    <div class="portfolio-item" data-cat="printing">
+      <img src="photos/PRINTING3.jfif" alt="Printing sample 3" loading="lazy" />
+      <div class="portfolio-badge">Printing</div>
+      <div class="portfolio-overlay"><h4>Printing Sample</h4><p>Print media</p></div>
+    </div>
+    <div class="portfolio-item" data-cat="printing">
+      <img src="photos/PRINTING4.jfif" alt="Printing sample 4" loading="lazy" />
+      <div class="portfolio-badge">Printing</div>
+      <div class="portfolio-overlay"><h4>Printing Sample</h4><p>Print media</p></div>
     </div>
     <div class="portfolio-item" data-cat="web">
-      <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop" alt="ShopKampala Website" loading="lazy" />
+      <img src="photos/WEB1.jfif" alt="Web project 1" loading="lazy" />
       <div class="portfolio-badge">Web</div>
-      <div class="portfolio-overlay"><h4>ShopKampala</h4><p>E-commerce Website</p></div>
+      <div class="portfolio-overlay"><h4>Web Project</h4><p>Website work</p></div>
     </div>
-    <div class="portfolio-item" data-cat="branding">
-      <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=400&h=300&fit=crop" alt="HealthCare Plus Logo" loading="lazy" />
-      <div class="portfolio-badge">Branding</div>
-      <div class="portfolio-overlay"><h4>HealthCare Plus</h4><p>Logo & Identity</p></div>
+    <div class="portfolio-item" data-cat="web">
+      <img src="photos/WEB2.jpg" alt="Web project 2" loading="lazy" />
+      <div class="portfolio-badge">Web</div>
+      <div class="portfolio-overlay"><h4>Web Project</h4><p>Website work</p></div>
     </div>
-    <div class="portfolio-item" data-cat="print">
-      <img src="https://images.unsplash.com/photo-1586717799252-bd134ad00e26?w=400&h=300&fit=crop" alt="EduKids Annual Report" loading="lazy" />
-      <div class="portfolio-badge">Print</div>
-      <div class="portfolio-overlay"><h4>EduKids Annual Report</h4><p>Print Design</p></div>
+    <div class="portfolio-item" data-cat="web">
+      <img src="photos/WEB3.jpg" alt="Web project 3" loading="lazy" />
+      <div class="portfolio-badge">Web</div>
+      <div class="portfolio-overlay"><h4>Web Project</h4><p>Website work</p></div>
+    </div>
+    <div class="portfolio-item" data-cat="shots">
+      <img src="photos/SHOT1.jfif" alt="Shot sample 1" loading="lazy" />
+      <div class="portfolio-badge">Shots</div>
+      <div class="portfolio-overlay"><h4>Shot</h4><p>Photography sample</p></div>
+    </div>
+    <div class="portfolio-item" data-cat="shots">
+      <img src="photos/SHOT11.jfif" alt="Shot sample 2" loading="lazy" />
+      <div class="portfolio-badge">Shots</div>
+      <div class="portfolio-overlay"><h4>Shot</h4><p>Photography sample</p></div>
+    </div>
+    <div class="portfolio-item" data-cat="shots">
+      <img src="photos/SHOT2.jfif" alt="Shot sample 3" loading="lazy" />
+      <div class="portfolio-badge">Shots</div>
+      <div class="portfolio-overlay"><h4>Shot</h4><p>Photography sample</p></div>
+    </div>
+    <div class="portfolio-item" data-cat="shots">
+      <img src="photos/SHOT22.jfif" alt="Shot sample 4" loading="lazy" />
+      <div class="portfolio-badge">Shots</div>
+      <div class="portfolio-overlay"><h4>Shot</h4><p>Photography sample</p></div>
+    </div>
+    <div class="portfolio-item" data-cat="shots">
+      <img src="photos/SHOT3.jfif" alt="Shot sample 5" loading="lazy" />
+      <div class="portfolio-badge">Shots</div>
+      <div class="portfolio-overlay"><h4>Shot</h4><p>Photography sample</p></div>
+    </div>
+    <div class="portfolio-item" data-cat="shots">
+      <img src="photos/SHOT4.jfif" alt="Shot sample 6" loading="lazy" />
+      <div class="portfolio-badge">Shots</div>
+      <div class="portfolio-overlay"><h4>Shot</h4><p>Photography sample</p></div>
+    </div>
+    <div class="portfolio-item" data-cat="shots">
+      <img src="photos/SHOT5.jfif" alt="Shot sample 7" loading="lazy" />
+      <div class="portfolio-badge">Shots</div>
+      <div class="portfolio-overlay"><h4>Shot</h4><p>Photography sample</p></div>
     </div>
     <div class="portfolio-item" data-cat="ui">
-      <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400&h=300&fit=crop" alt="LearnOnline Platform" loading="lazy" />
+      <img src="photos/UIX.jfif" alt="UI/UX sample 1" loading="lazy" />
       <div class="portfolio-badge">UI/UX</div>
-      <div class="portfolio-overlay"><h4>LearnOnline Platform</h4><p>UI/UX Design</p></div>
+      <div class="portfolio-overlay"><h4>UI/UX Sample</h4><p>Interface design</p></div>
+    </div>
+    <div class="portfolio-item" data-cat="ui">
+      <img src="photos/INSTER%20UIX.jfif" alt="UI/UX sample 2" loading="lazy" />
+      <div class="portfolio-badge">UI/UX</div>
+      <div class="portfolio-overlay"><h4>UI/UX Sample</h4><p>Interface design</p></div>
     </div>
   </div>
   <div style="text-align:center;margin-top:2.5rem;"><a href="#contact" class="btn-outline"><span class="material-icons" style="font-size:18px;">add</span>Load More Projects</a></div>
@@ -397,32 +493,32 @@
   <div class="clients-carousel" id="clientsCarousel">
     <div class="client-card">
       <div class="client-stars">★★★★★</div>
-      <p class="client-text">"Suphian transformed our brand completely. The new identity feels fresh, modern, and truly represents who we are. Exceptional creativity and professionalism."</p>
+      <p class="client-text">"Xuphian transformed our brand completely. The new identity feels fresh, modern, and truly represents who we are. Exceptional creativity and professionalism."</p>
       <div class="client-info"><div class="client-avatar" style="background:#2F6FED;">AM</div><div><div class="client-name">Amara Mwesigwa</div><div class="client-role">CEO, TechHub Uganda</div></div></div>
     </div>
     <div class="client-card">
       <div class="client-stars">★★★★★</div>
-      <p class="client-text">"The website she built for us exceeded every expectation. Fast, beautiful, and our customers love it. Suphian is a rare combination of design and tech talent."</p>
+      <p class="client-text">"The website she built for us exceeded every expectation. Fast, beautiful, and our customers love it. Xuphian is a rare combination of design and tech talent."</p>
       <div class="client-info"><div class="client-avatar" style="background:#FF7A3D;">PK</div><div><div class="client-name">Patrick Kasule</div><div class="client-role">Director, ShopKampala</div></div></div>
     </div>
     <div class="client-card">
       <div class="client-stars">★★★★★</div>
-      <p class="client-text">"Our school system now runs flawlessly thanks to Suphian's IT expertise. She also designed our entire communication suite — a true powerhouse professional."</p>
+      <p class="client-text">"Our school system now runs flawlessly thanks to Xuphian's IT expertise. She also designed our entire communication suite — a true powerhouse professional."</p>
       <div class="client-info"><div class="client-avatar" style="background:#102A6B;">RN</div><div><div class="client-name">Rose Nakayima</div><div class="client-role">Principal, SchoolBridge</div></div></div>
     </div>
     <div class="client-card">
       <div class="client-stars">★★★★★</div>
-      <p class="client-text">"Working with Suphian on our tourism campaign was a dream. She understood our vision instantly and delivered stunning visuals that captured Uganda's essence perfectly."</p>
+      <p class="client-text">"Working with Xuphian on our tourism campaign was a dream. She understood our vision instantly and delivered stunning visuals that captured Uganda's essence perfectly."</p>
       <div class="client-info"><div class="client-avatar" style="background:#5B8DEF;">JO</div><div><div class="client-name">James Okello</div><div class="client-role">Marketing Head, UTB</div></div></div>
     </div>
     <div class="client-card">
       <div class="client-stars">★★★★★</div>
-      <p class="client-text">"The mobile app UI Suphian designed for us saw a 60% jump in user retention in the first month. She truly understands user behavior and translates that into beautiful design."</p>
+      <p class="client-text">"The mobile app UI Xuphian designed for us saw a 60% jump in user retention in the first month. She truly understands user behavior and translates that into beautiful design."</p>
       <div class="client-info"><div class="client-avatar" style="background:#FF9A63;">SK</div><div><div class="client-name">Sarah Kiconco</div><div class="client-role">Product Lead, FinApp</div></div></div>
     </div>
     <div class="client-card">
       <div class="client-stars">★★★★★</div>
-      <p class="client-text">"Not only is she an incredible designer, her network infrastructure setup for our offices was flawless. Suphian brings the complete package — always my first recommendation."</p>
+      <p class="client-text">"Not only is she an incredible designer, her network infrastructure setup for our offices was flawless. Xuphian brings the complete package — always my first recommendation."</p>
       <div class="client-info"><div class="client-avatar" style="background:#1B4B8F;">DM</div><div><div class="client-name">David Mugisha</div><div class="client-role">COO, Nile Capital Bank</div></div></div>
     </div>
   </div>
@@ -578,7 +674,7 @@
 <footer>
   <div class="footer-grid">
     <div class="footer-brand">
-      <a href="#" class="logo">Suphian<span>.</span></a>
+      <a href="#" class="logo">Xuphian<span>.</span></a>
       <p>Graphics Designer & IT Professional based in Kampala, Uganda. Crafting memorable brands and building robust digital solutions since 2018.</p>
       <div class="footer-socials">
         <a href="https://www.instagram.com/mr.x.256ug?igsh=MWY2NDc2YnRzMGU0eQ==" class="social-btn" title="Instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
@@ -629,7 +725,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <p> 2025 <span class="pink">Suphian</span>. All rights reserved.</p>
+    <p> 2025 <span class="pink">Xuphian</span>. All rights reserved.</p>
     <p>Designed by megatech solutionsin Kampala, Uganda</p>
   </div>
 </footer>

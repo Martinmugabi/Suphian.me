@@ -230,8 +230,10 @@ html.dark footer .logo, html.dark footer p, html.dark footer h5, html.dark foote
 .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:0.55rem;}
 .footer-col ul a{color:var(--muted);font-size:0.85rem;transition:color 0.2s;display:flex;align-items:center;gap:0.35rem;}
 .footer-col ul a:hover{color:var(--pink);} 
-.footer-bottom{border-top:1px solid var(--border);padding-top:1.4rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;}
-
+.footer-bottom{border-top:1px solid var(--border);padding-top:1.4rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;}.footer-bottom p,
+.footer-bottom span,
+.footer-bottom a{color:#ff8a1f;}
+.footer-bottom .pink{color:#ffb86b;}
 /* SCROLL PROGRESS DOT — a small marker that travels a track as the page scrolls */
 .scroll-progress{position:fixed;right:26px;top:50%;transform:translateY(-50%);width:2px;height:170px;background:var(--border);border-radius:2px;z-index:900;}
 .scroll-progress-dot{position:absolute;left:50%;top:0;width:11px;height:11px;border-radius:50%;background:var(--orange);transform:translate(-50%,-50%);box-shadow:0 0 0 5px rgba(255,122,61,0.16);transition:top 0.08s linear;}

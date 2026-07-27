@@ -47,7 +47,7 @@ function handleSubmit(e){
   const subject=encodeURIComponent(`New message from ${name || 'Website visitor'}`);
   const body=encodeURIComponent(`Name: ${name || 'Unknown'}\nEmail: ${email || 'Not provided'}\nPhone: ${phone || 'Not provided'}\nService: ${service || 'Not selected'}\n\nMessage:\n${message || 'No message provided'}`);
   const emailLink=`mailto:ssebulimes@ku.ac.ug?subject=${subject}&body=${body}`;
-  const whatsappLink=`https://wa.me/256756925465?text=${encodeURIComponent(`Hello Suphian, I just sent a message from your website.\n\n${message}`)}`;
+  const whatsappLink=`https://wa.me/256756925465?text=${encodeURIComponent(`Hello Xuphian, I just sent a message from your website.\n\n${message}`)}`;
   const openLink=(url)=>{
     const win=window.open(url,'_blank','noopener,noreferrer');
     if(!win){window.location.href=url;}
@@ -59,7 +59,7 @@ function handleSubmit(e){
   btn.innerHTML='<span class="material-icons" style="font-size:18px;">check_circle</span>Sent';
   btn.style.background='var(--blue-deep)';
   if(note){
-    note.textContent='Thanks for contacting Suphian, I will be replying to you immediately.';
+    note.textContent='Thanks for contacting Xuphian, I will be replying to you immediately.';
     note.classList.add('show');
   }
   form.reset();
